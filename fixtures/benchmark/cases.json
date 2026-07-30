@@ -1,0 +1,14 @@
+[
+  {
+    "label": "synthetic-standard-table",
+    "carrier": "Meridian Health (synthetic)",
+    "documentPath": "synthetic-standard-table/document.txt",
+    "groundTruthPath": "synthetic-standard-table/ground-truth.json"
+  },
+  {
+    "label": "synthetic-current-vs-renewal",
+    "carrier": "Cascade Mutual (synthetic)",
+    "documentPath": "synthetic-current-vs-renewal/document.txt",
+    "groundTruthPath": "synthetic-current-vs-renewal/ground-truth.json"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "carrier": "Meridian Health Plan",
+  "group_id": "MH-884210",
+  "group_name": "Northgate Fabrication LLC",
+  "effective_date": "2027-01-01",
+  "previous_effective_date": "2026-01-01",
+  "overall_rate_change_pct": 7.4,
+  "is_non_renewal": false,
+  "notes": [
+    "Rates guaranteed for 12 months provided enrollment remains within 10% of current levels.",
+    "Minimum participation of 75% of eligible employees required.",
+    "Signed copy due by December 1, 2026."
+  ],
+  "plans": [
+    {
+      "plan_name": "Meridian Choice 1500 PPO",
+      "plan_type": "PPO",
+      "network": "Meridian Select",
+      "line_type": "medical",
+      "line_confidence": 1,
+      "offer_role": "renewal",
+      "rates": [
+        { "tier": "Employee Only", "amount_cents": 61244, "confidence": "high" },
+        { "tier": "Employee + Spouse", "amount_cents": 128513, "confidence": "high" },
+        { "tier": "Employee + Child(ren)", "amount_cents": 110239, "confidence": "high" },
+        { "tier": "Employee + Family", "amount_cents": 171483, "confidence": "high" }
+      ]
+    },
+    {
+      "plan_name": "Meridian DentalCare Plus",
+      "plan_type": "other",
+      "network": "Meridian Dental Open",
+      "line_type": "dental",
+      "line_confidence": 1,
+      "offer_role": "renewal",
+      "rates": [
+        { "tier": "Employee Only", "amount_cents": 4218, "confidence": "high" },
+        { "tier": "Employee + Spouse", "amount_cents": 8436, "confidence": "high" },
+        { "tier": "Employee + Child(ren)", "amount_cents": 9670, "confidence": "high" },
+        { "tier": "Employee + Family", "amount_cents": 14122, "confidence": "high" }
+      ]
+    }
+  ]
+}

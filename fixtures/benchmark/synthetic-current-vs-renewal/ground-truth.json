@@ -1,0 +1,57 @@
+{
+  "carrier": "Cascade Mutual Benefit Society",
+  "group_id": "CM-2019-77431",
+  "group_name": "Ridgeline Logistics, Inc.",
+  "effective_date": "2027-07-01",
+  "previous_effective_date": "2026-07-01",
+  "overall_rate_change_pct": 9.4,
+  "is_non_renewal": false,
+  "notes": [
+    "Plan is HSA-qualified. Employer HSA contributions are not reflected in the premiums shown.",
+    "Enrollment changes due no later than June 15, 2027."
+  ],
+  "plans": [
+    {
+      "plan_name": "Cascade Summit HDHP 3000 (current)",
+      "plan_type": "HDHP",
+      "network": "Cascade Statewide",
+      "line_type": "medical",
+      "line_confidence": 1,
+      "offer_role": "current",
+      "rates": [
+        { "tier": "Subscriber", "amount_cents": 44890, "confidence": "high" },
+        { "tier": "Subscriber + Spouse", "amount_cents": 94269, "confidence": "high" },
+        { "tier": "Subscriber + Child(ren)", "amount_cents": 80702, "confidence": "high" },
+        { "tier": "Subscriber + Family", "amount_cents": 125792, "confidence": "high" }
+      ]
+    },
+    {
+      "plan_name": "Cascade Summit HDHP 3000",
+      "plan_type": "HDHP",
+      "network": "Cascade Statewide",
+      "line_type": "medical",
+      "line_confidence": 1,
+      "offer_role": "renewal",
+      "rates": [
+        { "tier": "Subscriber", "amount_cents": 49125, "confidence": "high" },
+        { "tier": "Subscriber + Spouse", "amount_cents": 103163, "confidence": "high" },
+        { "tier": "Subscriber + Child(ren)", "amount_cents": 88315, "confidence": "high" },
+        { "tier": "Subscriber + Family", "amount_cents": 137642, "confidence": "high" }
+      ]
+    },
+    {
+      "plan_name": "Cascade Summit HDHP 5000",
+      "plan_type": "HDHP",
+      "network": "Cascade Statewide",
+      "line_type": "medical",
+      "line_confidence": 1,
+      "offer_role": "alternative",
+      "rates": [
+        { "tier": "Subscriber", "amount_cents": 40277, "confidence": "high" },
+        { "tier": "Subscriber + Spouse", "amount_cents": 84582, "confidence": "high" },
+        { "tier": "Subscriber + Child(ren)", "amount_cents": 72419, "confidence": "high" },
+        { "tier": "Subscriber + Family", "amount_cents": 112844, "confidence": "high" }
+      ]
+    }
+  ]
+}
