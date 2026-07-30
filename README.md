@@ -1,7 +1,6 @@
 # llm-document-extraction
 
-Structured data extraction from documents with Claude — and, more to the point,
-**a harness that measures whether the extraction is actually correct.**
+Structured data extraction from documents with Claude and **a harness that measures whether the extraction is actually correct.**
 
 The extraction half is the easy half. Any competent engineer can prompt a model
 for JSON. The part that decides whether the system is shippable is knowing your
